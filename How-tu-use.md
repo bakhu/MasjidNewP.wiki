@@ -2,8 +2,8 @@ Welcome to the MasjidNewP wiki!
 1) Install xampp
 2) creat DB 
 3) create PHP Files to connect to DB and CRUD(Creat, Read, Update, Delete) Methods.
+# db_connect.php
 ````
-# test 
 <?php
 define('DB_USER', "root"); // db user
 define('DB_PASSWORD', ""); // db password (mention your db password here)
